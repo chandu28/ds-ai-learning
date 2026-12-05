@@ -641,7 +641,7 @@ requires-dist = [
     { name = "scipy", specifier = ">=1.18.1" },
     { name = "seaborn", specifier = ">=0.13.2" },
     { name = "snowflake-connector-python", specifier = ">=4.8.1" },
-    { name = "snowflake-snowpark-python", specifier = ">=1.57.0" },
+    { name = "snowflake-snowpark-python", specifier = ">=1.59.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -2502,7 +2502,7 @@ wheels = [
 
 [[package]]
 name = "snowflake-snowpark-python"
-version = "1.57.0"
+version = "1.59.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cloudpickle" },
@@ -2515,9 +2515,9 @@ dependencies = [
     { name = "tzlocal" },
     { name = "wheel" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bf/c3/9f03e683e6ea45f690d85ec9498b839a3d11c35be0af541cfbd148908a24/snowflake_snowpark_python-1.57.0.tar.gz", hash = "sha256:6ebd3f81e2668dae706adc076b3aa0fbcd34995f59aa51d4825285e515575262", size = 1875160, upload-time = "2026-11-12T21:19:16.468Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/f2/b56f2290abc1d67a4c3a0e0d83557f22351b79f4b887f8f582ce77eec8ea/snowflake_snowpark_python-1.59.0.tar.gz", hash = "sha256:3e228575e199f682ac47b7f736efb6e03c774df5f2b8a5adeff0efa25903e086", size = 1933371, upload-time = "2026-12-01T13:57:10.609Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1d/3e/39b43d63a1cb38805ceaefa8c687ca79b5e4284fd28afb6082e6b0767ec1/snowflake_snowpark_python-1.57.0-py3-none-any.whl", hash = "sha256:a451c023692b271bca7a2122b5af7c1c5d94dd79a4d2b7d2926c1f7d39598986", size = 1963377, upload-time = "2026-11-12T21:19:14.577Z" },
+    { url = "https://files.pythonhosted.org/packages/e0/f5/3d7d61011b0691cb9456c6c656a79e6c98bfe1ed2d967a679d7eb99e2246/snowflake_snowpark_python-1.59.0-py3-none-any.whl", hash = "sha256:d1ca109c0adb68da8d0e346addb649ee7399351400a96eb08f73387853d5b1b2", size = 2022674, upload-time = "2026-12-01T13:57:08.854Z" },
 ]
 
 [[package]]
