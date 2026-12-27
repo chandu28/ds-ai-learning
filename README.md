@@ -125,3 +125,144 @@ This repository will grow through practical, end-to-end projects covering:
 ---
 
 **Status:** Learning and project development in progress.
+
+
+## Mission 30
+
+Mission 30 is the structured learning and project development programme for building strong Data Science and AI Engineering capabilities. This section records actual learning progress, implementation evidence, project milestones and upcoming priorities.
+
+It is separate from the repository's engineering setup and the professional portfolio in `portfolio-deployment/`.
+
+### Status definitions
+
+| Status | Meaning |
+|---|---|
+| Planned | Not started. |
+| In Progress | Work has started and evidence exists. |
+| Completed | Work has been completed and verifiable evidence exists. |
+
+A topic or project should not be marked Completed merely because it has been planned or its development environment has been configured.
+
+Review date: 27 December 2026.
+
+### Learning tracks
+
+| Track | Focus areas | Status |
+|---|---|---|
+| Python and DSA | Python fundamentals, data structures, algorithms, complexity, problem solving and testing. | Planned |
+| SQL and Database Engineering | SQL fundamentals, joins, CTEs, window functions, PostgreSQL and query optimisation. | Planned |
+| Data Science and Machine Learning | Statistics, Pandas, EDA, feature engineering, supervised and unsupervised learning, model evaluation. | Planned |
+| AI Engineering and LLMs | Recommendation systems, embeddings, retrieval, LLM fundamentals, evaluation and application development. | Planned |
+| Product Engineering | Requirements, modular architecture, APIs, testing, Git, Docker and deployment. | Planned |
+| Interview Preparation | Python, SQL, DSA, statistics, ML fundamentals, system design and project discussions. | Planned |
+
+### Learning commitment
+
+- Target: 30 learning hours per week.
+- Initial approach: Build consistency gradually before reaching the full target.
+- Primary language: Python.
+- Data Engineering: Supporting skillset.
+- Cloud deployment: AWS, Azure and Google Cloud concepts, with practical deployment exercises.
+- Snowflake: Include relevant revision and implementation.
+- Interview preparation: Target strong product-company interview standards.
+
+### Month 1 — Project portfolio
+
+Two independent projects will be developed during Month 1. They will use a compatible e-commerce dataset family while addressing different business problems.
+
+#### Project A — E-commerce Customer Intelligence Platform
+
+| Item | Description |
+|---|---|
+| Track | Data Science and Machine Learning |
+| Status | Planned |
+| Problem statement | Understand customer purchasing behaviour, identify valuable customer segments and discover retention opportunities. |
+| Initial dataset | Online Retail dataset |
+| Data preparation | Data cleaning, transaction validation, missing values, outlier analysis and feature engineering. |
+| Analytics | Exploratory Data Analysis, revenue trends, RFM analysis and customer behaviour. |
+| Machine learning | Customer segmentation using K-Means and clustering evaluation. |
+| Technology | Python, Pandas, NumPy, SciPy, Scikit-learn, SQL, PostgreSQL, Matplotlib, Seaborn and Plotly. |
+| Dashboard | Power BI |
+| Final outcome | Reproducible customer intelligence pipeline, segmentation analysis and interactive business dashboard. |
+
+#### Project B — E-commerce Product Recommendation Engine
+
+| Item | Description |
+|---|---|
+| Track | AI Engineering |
+| Status | Planned |
+| Problem statement | Recommend relevant products to customers and improve product discovery. |
+| Initial dataset | Online Retail dataset |
+| Data preparation | Customer-product interactions, transaction preparation and product features. |
+| Recommendation approaches | Popularity-based, content-based and later collaborative filtering. |
+| Ranking | Similarity scoring and Top-K recommendations. |
+| Evaluation | Precision@K, Recall@K, NDCG@K and catalogue coverage. |
+| Technology | Python, Pandas, NumPy, Scikit-learn, SQL and PostgreSQL. |
+| API | FastAPI, introduced as the project develops. |
+| Dashboard | Tableau |
+| Final outcome | Recommendation engine, evaluation framework, API and interactive performance dashboard. |
+
+Project implementation and technology choices will be refined based on actual dataset characteristics and learning progress.
+
+### Dataset strategy
+
+| Dataset | Purpose | Status |
+|---|---|---|
+| [Online Retail](https://www.kaggle.com/datasets/carrie1/ecommerce-data) | Initial dataset candidate for both Month 1 projects. | Selected |
+| [Online Retail II](https://www.kaggle.com/datasets/lakshmi25npathi/online-retail-dataset) | Potential alternative or extension. | Planned |
+| [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) | Potential future dataset for richer customer, order, product and review analysis. | Planned |
+
+Dataset selection does not mean that a dataset has been downloaded or validated. Those activities will be tracked separately.
+
+### Weekly progress log
+
+#### Week ending 14 November 2026
+
+- No Mission 30 learning or project implementation activity recorded.
+
+#### Week ending 27 December 2026
+
+- Mission 30 learning tracks and project structure defined.
+- Two Month 1 project directions agreed.
+- Online Retail selected as the initial dataset candidate.
+- Dataset download and validation remain Planned.
+- No learning-track or project implementation activity recorded.
+
+#### Week of 28 December 2026 – 3 January 2027
+
+Status: Upcoming.
+
+Planned priorities:
+
+- Begin Python fundamentals and DSA practice.
+- Revise SQL and database concepts.
+- Start statistics, Pandas and exploratory data analysis.
+- Learn recommendation-system fundamentals.
+- Define project requirements and initial data schemas.
+- Download and validate the Online Retail dataset.
+- Record implementation evidence in the repository.
+
+No future activities are marked Completed in advance.
+
+### Weekly review process
+
+At the end of each week:
+
+1. Review progress across all six learning tracks.
+2. Verify completed work through repository files, notebooks, scripts and tests.
+3. Update project milestones using actual implementation evidence.
+4. Record blockers and unfinished topics.
+5. Define priorities for the following week.
+6. Update this README and relevant project documentation.
+
+### Next priorities
+
+- Establish a consistent and sustainable learning routine.
+- Complete initial dataset download and validation.
+- Create separate implementation structures for both projects.
+- Build strong Python, SQL, Data Science and AI Engineering fundamentals.
+- Gradually progress from baseline implementations to production-oriented solutions.
+
+---
+
+**Current status:** Mission 30 learning tracks and both Month 1 projects are Planned. Online Retail is the agreed initial dataset candidate; download and validation are Planned. Last reviewed: 27 December 2026.

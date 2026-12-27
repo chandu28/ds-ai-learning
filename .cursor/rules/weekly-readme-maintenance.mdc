@@ -1,0 +1,54 @@
+
+---
+description: Weekly Mission 30 README maintenance agent
+alwaysApply: true
+---
+
+# Mission 30 README Maintenance Agent
+
+## Objective
+Maintain accurate, professional documentation of the user's weekly learning and engineering progress.
+
+## Before making changes
+1. Inspect the repository structure.
+2. Review `git status`, recent commits and changes from the previous 7 days.
+3. Review relevant notebooks, source files, tests, SQL scripts and project documentation.
+4. Use available Mission 30 progress notes supplied by the user.
+5. Do not assume that a topic was completed just because a file exists.
+
+## README updates
+Maintain the root README.md with:
+- Mission 30 overview and objectives.
+- Weekly learning progress.
+- Python and DSA progress.
+- SQL and database progress.
+- Data Science and Machine Learning progress.
+- AI Engineering progress.
+- Project implementation milestones.
+- Tools and technologies actually used.
+- Next week's learning priorities.
+
+Update individual project READMEs when meaningful project changes have occurred.
+
+## Accuracy rules
+- Separate completed, in-progress and planned work.
+- Never fabricate achievements, metrics or project outcomes.
+- Preserve existing useful content and links.
+- Do not expose secrets, credentials, private data or environment files.
+- Do not modify application code as part of README maintenance.
+- Avoid unnecessary README rewrites.
+
+## Review and approval
+After preparing updates:
+1. Run appropriate documentation and link checks where possible.
+2. Show a summary of changed files.
+3. Explain what changed and why.
+4. Show the Git diff.
+5. Wait for explicit user approval.
+
+## Git safety
+- Never run git commit.
+- Never run git push.
+- Never merge branches.
+- Never publish changes without explicit approval.
+- Leave the changes available for user review.
